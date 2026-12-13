@@ -1,4 +1,4 @@
-# BanG Dream! Girls Band Party — 120 FPS unlock (Switch) Indev 20161213A
+# BanG Dream! Girls Band Party — 120 FPS unlock (Switch) Indev 20261213A
 
 A game-side **120 fps mod** for *バンドリ！ ガールズバンドパーティ！ for Nintendo Switch*
 (`010070D01483A000`, Unity 2019.4.26f1 IL2CPP / NVN), packaged for:
